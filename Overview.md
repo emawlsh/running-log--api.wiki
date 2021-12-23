@@ -1,4 +1,5 @@
 ## HLD
+This application follows some of the best practices for REST APIs. Here, you can see that the process is compartmentalized, following the MVC design pattern.
 ![](https://github.com/emawlsh/running-log--api/blob/main/images/run-log-api-design.jpg)
 
 ## Controller Layer
