@@ -1,5 +1,5 @@
 ## HLD
-![](https://github.com/emawlsh/running-log--api/blob/main/images/run-log-api-design.png)
+![](https://github.com/emawlsh/running-log--api/blob/main/images/run-log-api-design.jpg)
 
 ## Entities
 This project contains Runner and Run entities.
