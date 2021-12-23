@@ -1,6 +1,21 @@
 ## HLD
 ![](https://github.com/emawlsh/running-log--api/blob/main/images/run-log-api-design.jpg)
 
+## Controller Layer
+The controller layer contains:
+- RunnerController 
+
+## Service layer
+The service layer contains
+- RunnerService
+- RunService
+- HttpUtil
+
+## Repository Layer
+The repository layer contains:
+- RunnerRepository
+- RunRepository
+
 ## Model Layer
 This project contains Runner and Run entities.
 A run can include the following information:
