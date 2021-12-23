@@ -1,7 +1,7 @@
 ## HLD
 ![](https://github.com/emawlsh/running-log--api/blob/main/images/run-log-api-design.jpg)
 
-## Entities
+## Model Layer
 This project contains Runner and Run entities.
 A run can include the following information:
 - Date
