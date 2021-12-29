@@ -7,3 +7,4 @@
 ![](https://github.com/emawlsh/running-log--api/blob/main/images/profileEdit.PNG)
 - Functional profile info edit form 
 - Profile picture upload not functional
+- Settings tab not functional
